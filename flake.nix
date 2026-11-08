@@ -779,7 +779,7 @@
 
           MAUVE = {
             hostname = "MAUVE.TERASCRIPTING";
-            profiles.system.path = deploy-rs.lib.x86_64-darwin.activate.darwin self.darwinConfigurations.MAUVE;
+            profiles.system.path = deploy-rs.lib.aarch64-darwin.activate.darwin self.darwinConfigurations.MAUVE;
           };
 
           BROWN = {
