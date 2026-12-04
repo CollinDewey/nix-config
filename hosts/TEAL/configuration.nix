@@ -206,6 +206,7 @@
       9098   # Omada (legacy web)
       19999  # netdata
       22000  # syncthing
+      25565  # Minecraft
     ];
 
     # 29810-29817 Omada
