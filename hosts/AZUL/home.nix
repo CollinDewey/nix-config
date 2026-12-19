@@ -1,7 +1,7 @@
 { pkgs, ... }:
 {
   home.packages = with pkgs; [
-    firefox
+    firefox-bin
   ];
 
   # Due to *reasons*, we want Firefox to use xwayland, but since this machine is weak, native Wayland is better
