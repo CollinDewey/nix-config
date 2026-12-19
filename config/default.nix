@@ -2,7 +2,7 @@
 
 {
   nixpkgs.config.permittedInsecurePackages = [
-    "electron-39.8.10" # Bitwarden-desktop NixOS/nixpkgs#526914
+    "cloud-hypervisor-53.1"
   ];
 
   # Nix
