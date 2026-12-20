@@ -29,7 +29,6 @@
     };
     gamescope = {
       enable = true;
-      capSysNice = true;
     };
   };
   #programs.steam.extraCompatPackages = with pkgs; [ proton-ge-bin proton-ge-rtsp-bin ];
